@@ -1,0 +1,2 @@
+Food;125.50
+Transport;-60
