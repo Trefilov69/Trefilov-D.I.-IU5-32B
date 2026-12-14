@@ -1,0 +1,4 @@
+Food;125.50
+Transport;60
+Food;74,5
+Books;340.00
